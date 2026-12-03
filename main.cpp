@@ -27,20 +27,40 @@ void text_length() {
     (void)n;
 }
 
+void sum_squares() {
+    int acc = 0;
+    for (int i = -5; i <= 5; ++i) acc += i * i;
+    (void)acc;
+}
+
+void fibonacci_sum() {
+    int f0 = 0, f1 = 1;
+    int acc = 0;
+    for (int i = 0; i < 10; ++i) {
+        acc += f0;
+        int next = f0 + f1;
+        f0 = f1;
+        f1 = next;
+    }
+    (void)acc;
+}
+
 extern "C" int noble_willow();
-extern "C" void placid_thorn();
-extern "C" void amber_signal();
-extern "C" void swift_orbit();
-extern "C" void cedar_cove();
+extern "C" void silver_willow();
+extern "C" void clever_compass();
+extern "C" void verdant_thorn();
+extern "C" void clever_boulder();
 
 int main() {
     sum_evens();
     reverse_text();
     product_range();
     text_length();
-    placid_thorn();
-    amber_signal();
-    swift_orbit();
-    cedar_cove();
+    sum_squares();
+    fibonacci_sum();
+    silver_willow();
+    clever_compass();
+    verdant_thorn();
+    clever_boulder();
     return noble_willow();
 }
