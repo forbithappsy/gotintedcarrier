@@ -21,12 +21,6 @@ void product_range() {
     (void)acc;
 }
 
-void text_length() {
-    std::string text = "cascade";
-    std::size_t n = text.size();
-    (void)n;
-}
-
 void sum_squares() {
     int acc = 0;
     for (int i = -5; i <= 5; ++i) acc += i * i;
@@ -46,21 +40,20 @@ void fibonacci_sum() {
 }
 
 extern "C" int noble_willow();
-extern "C" void silver_willow();
-extern "C" void clever_compass();
-extern "C" void verdant_thorn();
-extern "C" void clever_boulder();
+extern "C" void still_thicket();
+extern "C" void noble_quartz();
+extern "C" void still_canyon();
+extern "C" void hidden_summit();
 
 int main() {
     sum_evens();
     reverse_text();
     product_range();
-    text_length();
     sum_squares();
     fibonacci_sum();
-    silver_willow();
-    clever_compass();
-    verdant_thorn();
-    clever_boulder();
+    still_thicket();
+    noble_quartz();
+    still_canyon();
+    hidden_summit();
     return noble_willow();
 }
